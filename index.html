@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>自動日記アプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>自動日記アプリ</h1>
+
+    <input type="date" id="datePicker">
+    <button onclick="goToday()">今日</button>
+
+    <div>
+      <button id="startSpeech">音声入力開始</button>
+      <button id="stopSpeech">停止</button>
+      <button onclick="saveMemo()">保存</button>
+      <button onclick="generateSummary()">今日をひとことで</button>
+    </div>
+
+    <textarea id="memo"></textarea>
+    <p id="charCount">0文字</p>
+
+    <h2>今月の記録</h2>
+    <div id="calendar"></div>
+
+    <p id="summary"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
